@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакти - Мер Гусятина</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">Мер Гусятина 2025</div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про кандидата</a></li>
+        <li><a href="program.html">Програма</a></li>
+        <li><a href="news.html">Новини</a></li>
+        <li><a href="contact.html" class="active">Контакти</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Контакти</h1>
+      <p>Зв'яжіться з нами та долучайтеся до команди</p>
+    </div>
+  </section>
+
+  <section class="contact-page">
+    <div class="container">
+      <div class="contact-content">
+        <div class="contact-left">
+          <img
+            src="img/Людське.jpg" alt="#"class="contact-photo"/>
+        </div>
+
+        <div class="contact-right">
+          <h2>Як з нами зв'язатися</h2>
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Телефон</h4>
+                <p>+380 XX XXX XX XX</p>
+                <p class="contact-note">Пн-Пт: 9:00 - 18:00</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <p>info@example.com</p>
+                <p class="contact-note">Відповідаємо протягом 24 годин</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>Адреса штабу</h4>
+                <p>м. Гусятин, вул. Центральна, 1</p>
+                <p class="contact-note">Відкрито щодня 10:00 - 17:00</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-section">
+            <h3>Соціальні мережі</h3>
+            <p>Слідкуйте за новинами та оновленнями</p>
+
+            <div class="social-links-large">
+              <a href="#" class="social-link-large">
+                <span class="social-icon">📘</span>
+                <span>Facebook</span>
+              </a>
+              <a href="#" class="social-link-large">
+                <span class="social-icon">📷</span>
+                <span>Instagram</span>
+              </a>
+              <a href="#" class="social-link-large">
+                <span class="social-icon">✈️</span>
+                <span>Telegram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="schedule-section">
+        <h3>Графік зустрічей з виборцями</h3>
+
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <div class="schedule-date">Понеділок</div>
+            <div class="schedule-details">
+              <p><strong>10:00 - 12:00</strong> - Прийом громадян у штабі</p>
+            </div>
+          </div>
+
+          <div class="schedule-item">
+            <div class="schedule-date">Середа</div>
+            <div class="schedule-details">
+              <p><strong>15:00 - 17:00</strong> - Зустрічі в районах міста</p>
+            </div>
+          </div>
+
+          <div class="schedule-item">
+            <div class="schedule-date">П'ятниця</div>
+            <div class="schedule-details">
+              <p><strong>14:00 - 16:00</strong> - Прийом громадян у штабі</p>
+            </div>
+          </div>
+
+          <div class="schedule-item">
+            <div class="schedule-date">Субота</div>
+            <div class="schedule-details">
+              <p><strong>11:00 - 13:00</strong> - Відкриті зустрічі на площі</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-form-section">
+    <div class="container">
+      <h2>Напишіть нам</h2>
+      <p>Заповніть форму і ми зв'яжемося з вами найближчим часом</p>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Ваше ім'я *</label>
+          <input type="text" id="name" name="name" required placeholder="Введіть ваше ім'я" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="your@email.com"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" placeholder="+380 XX XXX XX XX" />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Тема звернення *</label>
+          <select id="subject" name="subject" required>
+            <option value="">Оберіть тему</option>
+            <option value="volunteer">Хочу стати волонтером</option>
+            <option value="meeting">Запис на зустріч</option>
+            <option value="question">Питання щодо програми</option>
+            <option value="suggestion">Пропозиція</option>
+            <option value="other">Інше</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Ваше повідомлення *</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            required
+            placeholder="Напишіть ваше повідомлення..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Відправити повідомлення</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="volunteer-cta">
+    <div class="container">
+      <h2>Станьте частиною команди!</h2>
+      <p>Долучайтеся до нашої команди волонтерів та допомагайте робити Гусятин кращим</p>
+
+      <div class="volunteer-benefits">
+        <div class="benefit-item">
+          <div class="benefit-icon">🤝</div>
+          <p>Нові знайомства</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">📚</div>
+          <p>Досвід роботи</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🎯</div>
+          <p>Реальні зміни</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Навігація</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про кандидата</a></li>
+            <li><a href="program.html">Програма</a></li>
+            <li><a href="news.html">Новини</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Контакти</h4>
+          <p>Телефон: +380 XX XXX XX XX</p>
+          <p>Email: info@example.com</p>
+          <p>Адреса: м. Гусятин, вул. Центральна, 1</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Соціальні мережі</h4>
+          <div class="social-links">
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Telegram</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Передвиборча кампанія. Мер Гусятина. Всі права захищені.</p>
+        <p class="footer-note">Матеріали розміщені на підставі чинного законодавства України</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
